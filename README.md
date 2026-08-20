@@ -1,2 +1,4 @@
 # VENOM
 # VENOM
+# VENOM git init git add README.md git commit -m first commit git branch -M main git remote add origin https://github.com/yashk212006/strawhats.git git push -u origin
+# VENOM
